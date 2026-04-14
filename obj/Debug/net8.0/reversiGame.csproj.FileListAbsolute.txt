@@ -1,0 +1,14 @@
+C:\Users\user1\Desktop\reversiGame\bin\Debug\net8.0\reversiGame.exe
+C:\Users\user1\Desktop\reversiGame\bin\Debug\net8.0\reversiGame.deps.json
+C:\Users\user1\Desktop\reversiGame\bin\Debug\net8.0\reversiGame.runtimeconfig.json
+C:\Users\user1\Desktop\reversiGame\bin\Debug\net8.0\reversiGame.dll
+C:\Users\user1\Desktop\reversiGame\bin\Debug\net8.0\reversiGame.pdb
+C:\Users\user1\Desktop\reversiGame\obj\Debug\net8.0\reversiGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Desktop\reversiGame\obj\Debug\net8.0\reversiGame.AssemblyInfoInputs.cache
+C:\Users\user1\Desktop\reversiGame\obj\Debug\net8.0\reversiGame.AssemblyInfo.cs
+C:\Users\user1\Desktop\reversiGame\obj\Debug\net8.0\reversiGame.csproj.CoreCompileInputs.cache
+C:\Users\user1\Desktop\reversiGame\obj\Debug\net8.0\reversiGame.dll
+C:\Users\user1\Desktop\reversiGame\obj\Debug\net8.0\refint\reversiGame.dll
+C:\Users\user1\Desktop\reversiGame\obj\Debug\net8.0\reversiGame.pdb
+C:\Users\user1\Desktop\reversiGame\obj\Debug\net8.0\reversiGame.genruntimeconfig.cache
+C:\Users\user1\Desktop\reversiGame\obj\Debug\net8.0\ref\reversiGame.dll
